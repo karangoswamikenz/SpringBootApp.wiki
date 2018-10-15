@@ -1,4 +1,5 @@
-SpringBootApp
+# SpringBootApp
+
 Go and build a simple Spring Boot microservice that takes in HTTP requests (via REST) and persists them to persistent storage.
 
 This is a classic microservice and you will cover a lot of ground:
