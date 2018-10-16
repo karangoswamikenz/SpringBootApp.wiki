@@ -1,6 +1,8 @@
 # SpringBootApp
 
-Go and build a simple Spring Boot microservice that takes in HTTP requests (via REST) and persists them to persistent storage.
+Go and build a simple Spring Boot [microservice](https://smartbear.com/learn/api-design/what-are-microservices/) that takes in HTTP requests (via REST) and persists them to persistent storage.
+
+Please read up on microservices [here](https://smartbear.com/learn/api-design/what-are-microservices/)
 
 This is a classic microservice and you will cover a lot of ground:
 
@@ -23,3 +25,6 @@ This is a classic microservice and you will cover a lot of ground:
 I say to use Spring Boot to do this because it abstracts a lot of the implementation away and allows you to focus on coming up to speed with enterprise design patterns and architecture.
 
 This tutorial is from: https://spring.io/guides/gs/spring-boot/
+
+We are building something like this:
+![microservices_architecture_block_diagram](https://smartbear.com/getattachment/Learn/API-Design/What-Is-Microservices-Architecture/Screen-Shot-2018-06-05-at-9-33-26-PM.png)
