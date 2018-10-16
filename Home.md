@@ -6,7 +6,7 @@ Please read up on microservices [here](https://smartbear.com/learn/api-design/wh
 
 ![microservices_architecture_block_diagram](https://smartbear.com/getattachment/Learn/API-Design/What-Is-Microservices-Architecture/Screen-Shot-2018-06-05-at-9-33-26-PM.png)
 
-This is a classic microservice and you will cover a lot of ground:
+This is a classic microservice and we will cover a lot of ground:
 
 * SOLID principles
 
