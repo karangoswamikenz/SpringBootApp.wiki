@@ -10,7 +10,7 @@ This is a classic microservice and you will cover a lot of ground:
 
 * [Inversion of Control](https://en.wikipedia.org/wiki/Inversion_of_control)/[Event driven](https://en.wikipedia.org/wiki/Event-driven_programming)
 
-* Composition vs Inheritence
+* [Composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) [vs](https://www.javaworld.com/article/2076814/core-java/inheritance-versus-composition--which-one-should-you-choose-.html) [Inheritence](https://www.thoughtworks.com/insights/blog/composition-vs-inheritance-how-choose)
 
 * DAO implementation (JPA/JDBC/take your pick!)
 
