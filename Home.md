@@ -8,7 +8,7 @@ This is a classic microservice and you will cover a lot of ground:
 
 * SOLID principles
 
-* Inversion of Control/Event driven
+* [Inversion of Control](https://en.wikipedia.org/wiki/Inversion_of_control)/[Event driven](https://en.wikipedia.org/wiki/Event-driven_programming)
 
 * Composition vs Inheritence
 
