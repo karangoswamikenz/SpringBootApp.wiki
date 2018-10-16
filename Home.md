@@ -4,22 +4,22 @@ Go and build a simple Spring Boot microservice that takes in HTTP requests (via 
 
 This is a classic microservice and you will cover a lot of ground:
 
-SOLID principles
+* SOLID principles
 
-Inversion of Control/Event driven
+* Inversion of Control/Event driven
 
-Composition vs Inheritence
+* Composition vs Inheritence
 
-DAO implementation (JPA/JDBC/take your pick!)
+* DAO implementation (JPA/JDBC/take your pick!)
 
-Transactions
+* Transactions
 
-Idempotency and REST
+* Idempotency and REST
 
-Controller/Service/Repo layers
+* Controller/Service/Repo layers
 
-Unit tests
+* Unit tests
 
-I say to use Spring Boot to do this because it abstract a lot of the implementation away and allows you to focus on coming up to speed with enterprise design patterns and architecture.
+I say to use Spring Boot to do this because it abstracts a lot of the implementation away and allows you to focus on coming up to speed with enterprise design patterns and architecture.
 
 This tutorial is from: https://spring.io/guides/gs/spring-boot/
