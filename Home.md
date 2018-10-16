@@ -25,6 +25,7 @@ This is a classic microservice and you will cover a lot of ground:
 I say to use Spring Boot to do this because it abstracts a lot of the implementation away and allows you to focus on coming up to speed with enterprise design patterns and architecture.
 
 This tutorial is from: https://spring.io/guides/gs/spring-boot/
+
 Look also: https://spring.io/guides/gs/rest-service/
 
 We are building something like this:
