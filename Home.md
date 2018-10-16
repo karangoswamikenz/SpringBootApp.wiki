@@ -1,6 +1,6 @@
 # SpringBootApp
 
-We are going to build a simple Spring Boot [microservice](https://smartbear.com/learn/api-design/what-are-microservices/) that takes in HTTP requests (via REST) and persists them to persistent storage.
+We are going to build a simple Spring Boot [microservice](https://smartbear.com/learn/api-design/what-are-microservices/) that takes in HTTP requests (via REST) and persists them to persistent storage. Microservices have many benefits for Agile and DevOps teams - Netflix, eBay, Amazon, Twitter, PayPal, and other tech stars have all evolved from monolithic to microservices architecture.
 
 Please read up on microservices [here](https://smartbear.com/learn/api-design/what-are-microservices/)
 
